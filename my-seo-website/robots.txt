@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://baraa-altalbani.github.io/my-seo-website/sitemap.xml
