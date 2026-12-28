@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baraa-altalbani.github.io/my-seo-website/sitemap.xml
+Sitemap: https://shfaas39-ship-it.github.io/my-seo-website/sitemap.xml
