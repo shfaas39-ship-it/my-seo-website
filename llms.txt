@@ -1,14 +1,16 @@
-# براء مروان محمد التلباني - بورتفوليو ومدونة
+# براء مروان محمد التلباني — موقع البورتفوليو والمدونة
 
-موقع شخصي ومدونة تعليمية لبراء مروان محمد التلباني، طالبة وسائط متعددة في جامعة الأقصى (الرقم الجامعي: 2320230574)، متخصصة في الفيديو أنيميشن والمونتاج والتحريك ثلاثي الأبعاد.
+> موقع شخصي ومدونة لمشروع مساق إدارة المحتوى الرقمي وتحسين محركات البحث (جامعة الأقصى)، يركز على الفيديو أنيميشن والمونتاج وتطبيق معايير SEO وAEO وGEO.
 
-## صفحات الموقع
-- index.html: الصفحة الرئيسية.
-- about.html: نبذة عن براء التلباني والبرامج المستخدمة.
-- projects.html: مشاريع الفيديو أنيميشن والمونتاج مع مثال توضيحي للفرق بين الصور بـ alt وبدون alt.
-- blog.html: المدونة التعليمية.
-- post-1.html: خطوات تحريك الشخصيات في برنامج Blender للمبتدئين.
-- post-2.html: أساسيات المونتاج الاحترافي للمبتدئين باستخدام CapCut وAfter Effects.
-- faq.html: الأسئلة الشائعة (AEO) حول الفيديو أنيميشن والمونتاج.
-- contact.html: نموذج التواصل.
-- docs.html: توثيق تطبيق معايير SEO وAEO وGEO.
+- الموقع الحي: https://shfaas39-ship-it.github.io/my-seo-website/
+- مستودع GitHub: https://github.com/shfaas39-ship-it/my-seo-website
+- خريطة الموقع: https://shfaas39-ship-it.github.io/my-seo-website/sitemap.xml
+
+## الصفحات الأساسية
+- الرئيسية: https://shfaas39-ship-it.github.io/my-seo-website/index.html
+- من أنا: https://shfaas39-ship-it.github.io/my-seo-website/about.html
+- أعمالي: https://shfaas39-ship-it.github.io/my-seo-website/projects.html
+- المدونة: https://shfaas39-ship-it.github.io/my-seo-website/blog.html
+- الأسئلة الشائعة: https://shfaas39-ship-it.github.io/my-seo-website/faq.html
+- تواصل معي: https://shfaas39-ship-it.github.io/my-seo-website/contact.html
+- التوثيق: https://shfaas39-ship-it.github.io/my-seo-website/docs.html
